@@ -1,5 +1,6 @@
 # Realistic Chat (NeoForge 1.21.1)
 
+## FUNCTIONALITY ADDED TO CREATE: RF
 Chat that behaves like talking in the real world. Messages are delivered per listener and blurred
 (using Minecraft's scrambled `§k` text) depending on how well that listener could hear.
 
